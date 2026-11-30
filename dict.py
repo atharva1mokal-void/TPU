@@ -63,3 +63,77 @@
 
 
 
+# countries = {
+#     "India": "New Delhi",
+#     "Japan": "Tokyo",
+#     "France": "Paris",
+#     "Brazil": "Brasília",
+#     "Australia": "Canberra",
+#     "America": "Washington DC"
+# }
+
+# # Print the entire dictionary
+# print("Dictionary:", countries)
+
+# # Print all keys
+# print("\nKeys:")
+# for key in countries.keys():
+#     print(key)
+
+# # Print all values
+# print("\nValues:")
+# for value in countries.values():
+#     print(value)
+
+
+# def get_capital(country_map, country_name):
+#     return country_map.get(country_name, "Not found")
+
+
+# user_country = input("\nEnter Country name: ").strip()
+# capital = get_capital(countries, user_country)
+# print("Capital =", capital)
+
+
+
+# student_dict = {
+#     "roll_no": 12,
+#     "name": "ram",
+#     "std": 9,
+#     "marks": 90
+# }
+
+# search_name = input("Enter student name: ").strip().lower()
+
+# if search_name == student_dict["name"].lower():
+#     print("Marks:", student_dict["marks"])
+# else:
+#     print("Student not found.")
+
+
+student = {
+    "Name": "Rahul",
+    "Age": 20,
+    "Branch": "Computer Engineering"
+}
+
+# i) Display the complete dictionary
+print("Complete dictionary:", student)
+
+# ii) Display the student's age using the key 'Age'
+print("Student's Age:", student["Age"])
+
+
+
+products = {
+    'Laptop': 50000,
+    'Mouse': 500,
+    'Keyboard': 1000
+}
+
+# i) Display the price of Mouse
+print("Price of Mouse:", products['Mouse'])
+
+# ii) Update price of Keyboard to 1200
+products['Keyboard'] = 1200
+print("Updated products:", products)
