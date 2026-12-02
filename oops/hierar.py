@@ -1,6 +1,6 @@
 class Vehicle:  # parent1
     def info(self):
-        print("This is Vehicle")
+        ("This is Vehicle")
 
 
 class Car(Vehicle):  # child 1
