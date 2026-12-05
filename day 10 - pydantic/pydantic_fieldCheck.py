@@ -6,4 +6,4 @@ class Product(BaseModel):
     contact_email: EmailStr
 
 
-item = Product(title="Laptop", price=9.56, contact_email="sales@example.com")
+item = Product(title="Laptop", price=999.56, contact_email="sales@example.com")
