@@ -38,10 +38,10 @@ try:
         # connection.commit()
         # print("Table droped successfully")
 
-        query5 = "drop database hospitaldb"
-        cursor.execute(query5)
-        connection.commit()
-        print("Database droped successfully")
+        # query5 = "drop database hospitaldb"
+        # cursor.execute(query5)
+        # connection.commit()
+        # print("Database droped successfully")
         
 
 except Error as e :
