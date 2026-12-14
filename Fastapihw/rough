@@ -1,0 +1,6 @@
+  student_id INT PRIMARY KEY,
+    student_name VARCHAR(50),
+    gender ENUM('Male', 'Female'),
+    city VARCHAR(50),
+    dept_id INT,
+    admission_year INT,
