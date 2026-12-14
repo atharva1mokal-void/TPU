@@ -20,3 +20,45 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+
+"""
+Username (leave blank to use 'atharvah.mokal'): Red
+Email address: Rwdvoid01@gmail.com
+Password: 
+Password (again): 
+Error: Your passwords didn't match.
+Password: 
+Password (again): 
+The password is too similar to the username.
+This password is too short. It must contain at least 8 characters.
+Bypass password validation and create user anyway? [y/N]: Mokal@01
+Password: 
+Password (again): 
+Superuser created successfully.
+(.venv) PS D:\CODEAD\TPU\Day 4 django\student_crud> 
+
+
+
+
+
+API Endpoints
+GET All Students
+GET
+http://127.0.0.1:8000/api/studentsApi/
+
+GET Single Student
+GET
+http://127.0.0.1:8000/api/studentsApi/1/
+
+CREATE Student
+POST
+http://127.0.0.1:8000/api/studentsApi/
+
+UPDATE Student
+PUT
+http://127.0.0.1:8000/api/studentsApi/2/
+
+DELETE Student
+DELETE
+http://127.0.0.1:8000/api/studentsApi/2/"""
