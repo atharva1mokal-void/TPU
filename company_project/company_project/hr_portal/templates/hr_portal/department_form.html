@@ -1,0 +1,20 @@
+{% extends "hr_portal/base.html" %}
+
+{% block title %}Add Department{% endblock %}
+
+{% block content %}
+<h1>Add Department</h1>
+<form method="post">
+    {% csrf_token %}
+    {% for field in form %}
+        <div class="form-group">
+            {{ field.label_tag }}
+            {{ field }}
+            {% if field.errors %}
+                <small style="color: #c62828;">{{ field.errors|striptags }}</small>
+            {% endif %}
+        </div>
+    {% endfor %}
+    <button type="submit">Save Department</button>
+</form>
+{% endblock %}
