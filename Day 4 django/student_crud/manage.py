@@ -61,4 +61,4 @@ http://127.0.0.1:8000/api/studentsApi/2/
 
 DELETE Student
 DELETE
-http://127.0.0.1:8000/api/studentsApi/2/"""
+http://127.0.0.1:8000/api/studentsApi/2"""
